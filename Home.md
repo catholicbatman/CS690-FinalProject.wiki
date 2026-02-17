@@ -1,6 +1,4 @@
-Welcome to the CS690-FinalProject for Gabriel Dannemiller wiki!
-
-Here is the scenario I had:
+Welcome to the CS690-FinalProject for Gabriel Dannemiller wiki! My scenario and also my requirements are listed below.
 
 Scenario: A Day in the Life of Liam
 
@@ -36,3 +34,4 @@ After dinner, Liam takes Bella for a walk and decides to skip the park today. �
 
 “I need to track her health and activities better,” he thinks, jotting down a rough plan in his notebook.
 
+# # Business Requirement
