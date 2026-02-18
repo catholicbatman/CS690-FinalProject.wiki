@@ -34,4 +34,28 @@ After dinner, Liam takes Bella for a walk and decides to skip the park today. �
 
 “I need to track her health and activities better,” he thinks, jotting down a rough plan in his notebook.
 
-# # Business Requirement
+## Business Requirement
+ 
+Create a software to track and manage a dog's health, activities, and supply.
+
+## Use cases
+* UC1: Manage Supply Inventory
+	* FR1: List low supply items
+	* FR2: Display selection menu of supply types
+	* FR3: View exact inventory
+	* FR4: Edit inventory for a selected item
+* UC2: Track Medical Information
+	* FR1: Selection screen for appointments, vaccinations, and medications
+	* FR2: View vet appointments (current or past)
+	* FR3: Add vet appointment (date, reason, time)
+	* FR4: Mark Appointment complete
+	* FR5: Remove Appointment
+	* FR6: Record a vaccination (type, date, if recurring, recurrence time)
+	* FR7: Vaccination reminders
+	* FR8: Vaccination history
+	* FR9: View current medications
+	* FR10: Add/remove medications
+	* FR11: Medication administration reminders
+	* NFR1:PER1: Adding appointments, medications, and vaccinations in the record will take the system less than 5.0 seconds.
+
+
