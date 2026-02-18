@@ -1,6 +1,6 @@
-Welcome to the CS690-FinalProject for Gabriel Dannemiller wiki! My scenario and also my requirements are listed below.
+# Welcome to the CS690-FinalProject for Gabriel Dannemiller wiki! My scenario and also my requirements are listed below.
 
-Scenario: A Day in the Life of Liam
+## Scenario: A Day in the Life of Liam
 
 Morning
 
@@ -57,5 +57,16 @@ Create a software to track and manage a dog's health, activities, and supply.
 	* FR10: Add/remove medications
 	* FR11: Medication administration reminders
 	* NFR1:PER1: Adding appointments, medications, and vaccinations in the record will take the system less than 5.0 seconds.
+* UC3: Track Exercise
+	* FR1: Record a walk (data, time-walked)
+	* FR2: View walks recorded today
+	* FR3: View recorded walks for the week
+* UC4: Control Meal Records
+	* FR1: View daily meal log
+	* FR2: Add meal to log (type, date/time)
+* UC5: Track dog physical information
+	* FR1: View dog weight history
+	* FR2: Add new dog weight to history (date, weight)
+	* FR3: View dog birthday/age
 
 
