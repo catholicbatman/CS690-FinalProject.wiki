@@ -40,9 +40,10 @@ Create a software to track and manage a dog's health, activities, and supply.
 
 ## Use cases
 * UC1: Manage Supply Inventory
-	* FR1: List low supply items
-	* FR2: Display selection menu of supply types
-	* FR3: View exact inventory
+
+	* [FR1: List low supply items](https://github.com/catholicbatman/CS690-FinalProject/issues/1)
+	* [FR2: Display selection menu of supply types](https://github.com/catholicbatman/CS690-FinalProject/issues/2)
+	* [FR3: View exact inventory]
 	* FR4: Edit inventory for a selected item
 * UC2: Track Medical Information
 	* FR1: Selection screen for appointments, vaccinations, and medications
