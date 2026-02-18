@@ -43,8 +43,8 @@ Create a software to track and manage a dog's health, activities, and supply.
 
 	* [FR1: List low supply items](https://github.com/catholicbatman/CS690-FinalProject/issues/1)
 	* [FR2: Display selection menu of supply types](https://github.com/catholicbatman/CS690-FinalProject/issues/2)
-	* [FR3: View exact inventory]
-	* FR4: Edit inventory for a selected item
+	* [FR3: View exact inventory](https://github.com/catholicbatman/CS690-FinalProject/issues/3)
+	* [FR4: Edit inventory for a selected item](https://github.com/catholicbatman/CS690-FinalProject/issues/4)
 * UC2: Track Medical Information
 	* FR1: Selection screen for appointments, vaccinations, and medications
 	* FR2: View vet appointments (current or past)
