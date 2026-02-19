@@ -59,15 +59,15 @@ Create a software to track and manage a dog's health, activities, and supply.
 	* [FR11: Medication administration reminders](https://github.com/catholicbatman/CS690-FinalProject/issues/15)
 	* [NFR1:PER1: Adding appointments, medications, and vaccinations in the record will take the system less than 5.0 seconds.](https://github.com/catholicbatman/CS690-FinalProject/issues/16)
 * UC3: Track Exercise
-	* FR1: Record a walk (data, time-walked)
-	* FR2: View walks recorded today
-	* FR3: View recorded walks for the week
+	* [FR1: Record a walk (data, time-walked)](https://github.com/catholicbatman/CS690-FinalProject/issues/17)
+	* [FR2: View walks recorded today](https://github.com/catholicbatman/CS690-FinalProject/issues/18)
+	* [FR3: View recorded walks for the week](https://github.com/catholicbatman/CS690-FinalProject/issues/19)
 * UC4: Control Meal Records
-	* FR1: View daily meal log
-	* FR2: Add meal to log (type, date/time)
+	* [FR1: View daily meal log](https://github.com/catholicbatman/CS690-FinalProject/issues/20)
+	* [FR2: Add meal to log (type, date/time)](https://github.com/catholicbatman/CS690-FinalProject/issues/21)
 * UC5: Track dog physical information
-	* FR1: View dog weight history
-	* FR2: Add new dog weight to history (date, weight)
-	* FR3: View dog birthday/age
+	* [FR1: View dog weight history](https://github.com/catholicbatman/CS690-FinalProject/issues/22)
+	* [FR2: Add new dog weight to history (date, weight)](https://github.com/catholicbatman/CS690-FinalProject/issues/23)
+	* [FR3: View dog birthday/age](https://github.com/catholicbatman/CS690-FinalProject/issues/24)
 
 
