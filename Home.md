@@ -50,14 +50,14 @@ Create a software to track and manage a dog's health, activities, and supply.
 	* [FR2: View vet appointments (current or past)](https://github.com/catholicbatman/CS690-FinalProject/issues/6)
 	* [FR3: Add vet appointment (date, reason, time)](https://github.com/catholicbatman/CS690-FinalProject/issues/7)
 	* [FR4: Mark Appointment complete](https://github.com/catholicbatman/CS690-FinalProject/issues/8)
-	* FR5: Remove Appointment
-	* FR6: Record a vaccination (type, date, if recurring, recurrence time)
-	* FR7: Vaccination reminders
-	* FR8: Vaccination history
-	* FR9: View current medications
-	* FR10: Add/remove medications
-	* FR11: Medication administration reminders
-	* NFR1:PER1: Adding appointments, medications, and vaccinations in the record will take the system less than 5.0 seconds.
+	* [FR5: Remove Appointment](https://github.com/catholicbatman/CS690-FinalProject/issues/9)
+	* [FR6: Record a vaccination(type, date, if recurring, recurrence time)](https://github.com/catholicbatman/CS690-FinalProject/issues/10)
+	* [FR7: Vaccination reminders](https://github.com/catholicbatman/CS690-FinalProject/issues/11)
+	* [FR8: Vaccination history](https://github.com/catholicbatman/CS690-FinalProject/issues/12)
+	* [FR9: View current medications](https://github.com/catholicbatman/CS690-FinalProject/issues/13)
+	* [FR10: Add/remove medications](https://github.com/catholicbatman/CS690-FinalProject/issues/14)
+	* [FR11: Medication administration reminders](https://github.com/catholicbatman/CS690-FinalProject/issues/15)
+	* [NFR1:PER1: Adding appointments, medications, and vaccinations in the record will take the system less than 5.0 seconds.](https://github.com/catholicbatman/CS690-FinalProject/issues/16)
 * UC3: Track Exercise
 	* FR1: Record a walk (data, time-walked)
 	* FR2: View walks recorded today
