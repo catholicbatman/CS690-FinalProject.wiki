@@ -70,4 +70,9 @@ Create a software to track and manage a dog's health, activities, and supply.
 	* [FR2: Add new dog weight to history (date, weight)](https://github.com/catholicbatman/CS690-FinalProject/issues/23)
 	* [FR3: View dog birthday/age](https://github.com/catholicbatman/CS690-FinalProject/issues/24)
 
+## Constraints
+
+* The UI will be console-based.
+* You have to use dotnet latest version (10 currently).
+
 
