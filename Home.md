@@ -46,10 +46,10 @@ Create a software to track and manage a dog's health, activities, and supply.
 	* [FR3: View exact inventory](https://github.com/catholicbatman/CS690-FinalProject/issues/3)
 	* [FR4: Edit inventory for a selected item](https://github.com/catholicbatman/CS690-FinalProject/issues/4)
 * UC2: Track Medical Information
-	* FR1: Selection screen for appointments, vaccinations, and medications
-	* FR2: View vet appointments (current or past)
-	* FR3: Add vet appointment (date, reason, time)
-	* FR4: Mark Appointment complete
+	* [FR1: Selection screen for appointments, vaccinations, and medications](https://github.com/catholicbatman/CS690-FinalProject/issues/5)
+	* [FR2: View vet appointments (current or past)](https://github.com/catholicbatman/CS690-FinalProject/issues/6)
+	* [FR3: Add vet appointment (date, reason, time)](https://github.com/catholicbatman/CS690-FinalProject/issues/7)
+	* [FR4: Mark Appointment complete](https://github.com/catholicbatman/CS690-FinalProject/issues/8)
 	* FR5: Remove Appointment
 	* FR6: Record a vaccination (type, date, if recurring, recurrence time)
 	* FR7: Vaccination reminders
