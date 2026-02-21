@@ -77,4 +77,12 @@ Create a software to track and manage a dog's health, activities, and supply to 
 
 <img width="1013" height="1007" alt="image" src="https://github.com/user-attachments/assets/5454989a-e26a-4b02-82c0-d4e935e033de" />
 
+## Prioritization and Reasoning
+
+### Use Cases
+
+* High Priority: UC1, UC2 
+* Reasoning: Both of these use cases are the most important because they might mean the difference between the dog surviving or not since they have to do with managing the medical issues and food supply. So while all of the use issues are things the user requested these two take top priority.
+
+
 
