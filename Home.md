@@ -67,7 +67,6 @@ Create a software to track and manage a dog's health, activities, and supply to 
 * UC5: Track dog physical information
 	* [FR21: View dog weight history](https://github.com/catholicbatman/CS690-FinalProject/issues/22)
 	* [FR22: Add new dog weight to history (date, weight)](https://github.com/catholicbatman/CS690-FinalProject/issues/23)
-	* [FR23: View dog birthday/age](https://github.com/catholicbatman/CS690-FinalProject/issues/24)
 
 ## Constraints
 
