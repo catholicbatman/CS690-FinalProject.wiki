@@ -36,13 +36,12 @@ After dinner, Liam takes Bella for a walk and decides to skip the park today. â€
 
 ## Business Requirement
  
-Create a software to track and manage a dog's health, activities, and supply.
+Create a software for a user to track and manage a dog's health, activities, and supply to help reduce forgetfulness of that information.
 
 ## Use cases
 * UC1: Manage Supply Inventory
-
 	* [FR1: List low supply items](https://github.com/catholicbatman/CS690-FinalProject/issues/1)
-	* [FR2: Display selection menu of supply types](https://github.com/catholicbatman/CS690-FinalProject/issues/2)
+	* [FR2: Add item to supply inventory](https://github.com/catholicbatman/CS690-FinalProject/issues/2)
 	* [FR3: View exact inventory](https://github.com/catholicbatman/CS690-FinalProject/issues/3)
 	* [FR4: Edit inventory for a selected item](https://github.com/catholicbatman/CS690-FinalProject/issues/4)
 * UC2: Track Medical Information
@@ -57,7 +56,7 @@ Create a software to track and manage a dog's health, activities, and supply.
 	* [FR13: View current medications](https://github.com/catholicbatman/CS690-FinalProject/issues/13)
 	* [FR14: Add/remove medications](https://github.com/catholicbatman/CS690-FinalProject/issues/14)
 	* [FR15: Medication administration reminders](https://github.com/catholicbatman/CS690-FinalProject/issues/15)
-	* [NFR1:PER1: Adding appointments, medications, and vaccinations in the record will take the system less than 5.0 seconds.](https://github.com/catholicbatman/CS690-FinalProject/issues/16)
+	* [NFR1:PER1: Adding appointments, medications, and vaccinations in the record will take the system less than 5.0 seconds on average per addition.](https://github.com/catholicbatman/CS690-FinalProject/issues/16)
 * UC3: Track Exercise
 	* [FR16: Record a walk (data, time-walked)](https://github.com/catholicbatman/CS690-FinalProject/issues/17)
 	* [FR17: View walks recorded today](https://github.com/catholicbatman/CS690-FinalProject/issues/18)
