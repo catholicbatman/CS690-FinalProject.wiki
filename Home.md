@@ -36,7 +36,7 @@ After dinner, Liam takes Bella for a walk and decides to skip the park today. â€
 
 ## Business Requirement
  
-Create a software for a user to track and manage a dog's health, activities, and supply to help reduce forgetfulness of that information.
+Create a software to track and manage a dog's health, activities, and supply to help the user keep this information organized and reduce forgetfulness of it.
 
 ## Use cases
 * UC1: Manage Supply Inventory
