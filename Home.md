@@ -82,7 +82,21 @@ Create a software to track and manage a dog's health, activities, and supply to 
 ### Use Cases
 
 * High Priority: UC1, UC2 
-* Reasoning: Both of these use cases are the most important because they might mean the difference between the dog surviving or not since they have to do with managing the medical issues and food supply. So while all of the use issues are things the user requested these two take top priority.
+Reasoning: Both of these use cases are the most important for the user (Liam) because they might mean the difference between the dog surviving or not since they have to do with managing the medical issues and having food supply. So while all of the use issues are things the user requested these two take top priority.
 
+* Medium Priority: UC3
+Reasoning: Tracking the dog's exercise is valuable for it's health and requested by the user (Liam), but not as important as medical issues or food supply, however it is more important than the dog's weight and meal recording. 
 
+* Low Priority: UC4, UC5
+Reasoning: Managing the meals in a log and tracking the dog's weight are requested by the user and provide valuable intel for tracking of foods the dog is eating as well as weight but that is not as important as exercise or medical needs.
+
+### Functional Requirements
+
+*High Priority: FR3, FR4, FR6, FR7, FR13, FR14, FR15, FR16, FR17
+Reasoning: These functional requirements focus on the most critical aspects of the software for Liam's needs for his dog, namely, managing food inventory, medications, veterinary appointments, and recording exercise.
+
+*Medium Priority: FR1, FR10, FR11, FR12, FR18, FR19, FR20, FR21, FR22
+Reasoning: These functional requirements are things that add to the high priority requirements to make them more expansive or provide additional functionality, such as listing low supply items, recording meal information, and viewing a weekly walk record, however these are not as significant as the high priority one and therefore are a lower priority.
+
+*Low Priority
 
