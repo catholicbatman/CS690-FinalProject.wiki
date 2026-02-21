@@ -73,4 +73,8 @@ Create a software to track and manage a dog's health, activities, and supply to 
 * The UI will be console-based.
 * You have to use dotnet latest version (10 currently).
 
+## Prototype
+
+<img width="1013" height="1007" alt="image" src="https://github.com/user-attachments/assets/5454989a-e26a-4b02-82c0-d4e935e033de" />
+
 
