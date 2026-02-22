@@ -92,12 +92,12 @@ Reasoning: Managing the meals in a log and tracking the dog's weight are request
 
 ### Functional Requirements
 
-*High Priority: FR2, FR3, FR4, FR6, FR7, FR13, FR14, FR15, FR16, FR17
+* High Priority: FR2, FR3, FR4, FR6, FR7, FR13, FR14, FR15, FR16, FR17
 Reasoning: These functional requirements focus on the most critical aspects of the software for Liam's needs for his dog, namely, managing food inventory, medications, veterinary appointments, and recording exercise.
 
-*Medium Priority: FR1, FR10, FR11, FR12, FR18, FR19, FR20, FR21, FR22, NFR1
+* Medium Priority: FR1, FR10, FR11, FR12, FR18, FR19, FR20, FR21, FR22, NFR1
 Reasoning: These functional requirements are things that add to the high priority requirements to make them more expansive or provide additional functionality, such as listing low supply items, recording meal information, and viewing a weekly walk record, however these are not as significant as the high priority one and therefore are a lower priority. The nonfunctional requirement is placed here because although it is important that the system record medical information into the logs quickly, it's not critical to be super fast as long as it works initially for the user, but it is necessary to eventually get it to be quickly responsive as the medical aspects of the dog are the most important.
 
-*Low Priority: FR5, FR8, FR9
+* Low Priority: FR5, FR8, FR9
 Reasoning: These functional requirements are kind of like the icing on the cake. The provide some additional things that aren't strictly necessary but help with functionality and make the system use easier for the user. These include things like marking an appointment complete or removing one, and having a nice selection screen.
 
