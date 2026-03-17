@@ -9,10 +9,28 @@ Here's how you can recreate the development environment for this project.
 * Run the following command to clone the repository to your local development environment: `git clone https://github.com/catholicbatman/CS690-FinalProject`
 
 ### Testing for the project
-* First change directory into the solution folder of the project
+* Be sure you are in the project directory/folder
+* First, change directory into the solution folder of the project
 	* `cd final-project`
-* Second run the test command
+* Second, run the test command
 	* `dotnet test`
 
-### Running
+### Running the project
+* Be sure you are in the project directory/folder
+* First, change directory into the solution folder of the project
+	* `cd final-project`
+* Second, change directory into the project folder
+	* `cd main`
+* Third, use the run command
+	* `dotnet run`
+
+### Development
+The repository is protected so you can not commit to the main branch directly. To contribute to the project please follow these directions:
+* Create a branch
+* Make the changes you would like to see
+* Test locally first to see if it passes the tests
+* Commit and then push your branch
+* Create a pull request
+* Wait for approval
+
 
