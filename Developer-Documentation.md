@@ -33,4 +33,10 @@ The repository is protected so you can not commit to the main branch directly. T
 * Create a pull request
 * Wait for approval
 
+### Making a Release
+* Make sure you are inside the solution directory/folder
+	* `dotnet publish`
+	* Copy and paste `Medication_List.txt` and `Appointment_List.txt` to the publish folder noted in the output of the command
+	* `zip -r final-project.zip *` to create the zip file which holds the executables
+* Create a new release in the Github with the appropriate number and notes
 
