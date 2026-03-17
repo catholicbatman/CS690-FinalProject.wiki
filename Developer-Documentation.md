@@ -8,3 +8,11 @@ Here's how you can recreate the development environment for this project.
 ### Clone the repository
 * Run the following command to clone the repository to your local development environment: `git clone https://github.com/catholicbatman/CS690-FinalProject`
 
+### Testing for the project
+* First change directory into the solution folder of the project
+	* `cd final-project`
+* Second run the test command
+	* `dotnet test`
+
+### Running
+
