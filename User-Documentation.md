@@ -21,7 +21,14 @@ This document is to show how to run and use this application when running.
 <img width="240" height="112" alt="Screenshot 2026-03-20 182407" src="https://github.com/user-attachments/assets/629d7ce6-1ead-422b-9826-f6a85682639f" />
 
 * If there are appointments and you view appointments you will get a screen that looks like this with appointments in a numbered list that are either scheduled or completed and tell what the reason is and when the appointment is (day and time).
-<img width="234" height="212" alt="Screenshot 2026-03-20 182620" src="https://github.com/user-attachments/assets/77ae308c-5c7e-4967-a198-ce5ec4ed5cf0" />
+<img width="258" height="395" alt="Screenshot 2026-03-20 182603" src="https://github.com/user-attachments/assets/0046363d-27bc-478e-af2b-0b4acf801ee2" />
 
-* If you choose to add an appointment, you will have to answer a small series of questions to add your appointment. Those questions include what the reason is, what year, month, and day the appointment is scheduled for, and finally the time of the appointment - first listing the hour of the appointment and then the minutes. IMPORTANT: You give the hour in 24 hour format, so 6 PM would be 18. The program will not take an AM or PM input, simply the hour of the appointment (and then the minutes). An example entry to these series of questions is shown below.
+* If you choose to add an appointment, you will have to answer a small series of questions to add your appointment. Those questions include what the reason is, what year, month, and day the appointment is scheduled for, and finally the time of the appointment - first listing the hour of the appointment and then the minutes. You will hit enter after each entry. IMPORTANT: You give the hour in 24 hour format, so 6 PM would be 18. The program will not take an AM or PM input, simply the hour of the appointment (and then the minutes). An example entry to these series of questions is shown below.
 <img width="806" height="116" alt="Screenshot 2026-03-20 182503" src="https://github.com/user-attachments/assets/c904b0d6-12bd-4e01-bd26-c447d1d28aa6" />
+
+* If you wish to mark an appointment complete you will select the menu from a selection menu like the one below, provided you have appointments added.
+<img width="288" height="239" alt="Screenshot 2026-03-20 182531" src="https://github.com/user-attachments/assets/27d778e1-941d-4bca-92db-ae3cf47e8c41" />
+
+* If you want to remove an appointment, you use the drop down menu to select an appointment that has already been made to remove. See the below example to see how the menu will look. 
+<img width="234" height="212" alt="Screenshot 2026-03-20 182620" src="https://github.com/user-attachments/assets/1c565903-6282-4d00-8b2f-59615447f17e" />
+
