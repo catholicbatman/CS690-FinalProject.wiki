@@ -8,4 +8,17 @@ This document is to show how to run and use this application when running.
 * Currently, in version 1.0.0, only the `Track Medical Information` option on the initial menu is implemented and therefore working. Two of the three options under the Track Medical Information submenu are fully implemented and should work perfectly: `Appointments` and `Medications`. All of the other menu and submenu options are COMING SOON, so bear with us as we work to fully develop this software! 
 
 ### Usage
-* You will face an initial menu where you can choose what you want to manage. 
+
+* The app uses the selection panel for you to choose what you would like to do.
+
+* You will face an initial menu where you can choose what to manage. Currently only the Track Medical Information option is implemented (as stated). 
+<img width="352" height="130" alt="Screenshot 2026-03-20 182353" src="https://github.com/user-attachments/assets/cbcb9b52-1167-4461-9d58-db3b5881ca30" />
+
+* After selecting the Track Medical Information option you will face a submenu for items to manage that looks as follows:
+<img width="257" height="98" alt="Screenshot 2026-03-20 182359" src="https://github.com/user-attachments/assets/72b4db0f-e388-4800-866c-663021bfc719" />
+
+* If you choose to manage appointments you will be given a menu with a few options for managing appointments that looks like this:
+<img width="240" height="112" alt="Screenshot 2026-03-20 182407" src="https://github.com/user-attachments/assets/629d7ce6-1ead-422b-9826-f6a85682639f" />
+
+* If there are appointments and you view appointments you will get a screen that looks like this with appointments in a numbered list that are either scheduled or completed and tell what the reason is and when the appointment is (day and time).
+<img width="234" height="212" alt="Screenshot 2026-03-20 182620" src="https://github.com/user-attachments/assets/77ae308c-5c7e-4967-a198-ce5ec4ed5cf0" />
