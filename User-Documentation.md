@@ -9,7 +9,7 @@ This document is to show how to run and use this application when running.
 
 ### Usage
 
-* The app uses the selection panel for you to choose what you would like to do.
+* The app uses the selection panel for you to choose what you would like to do. You can pick an option by using arrow keys to move up and down and hitting enter to choose the option you want on all selection menus.
 
 * You will face an initial menu where you can choose what to manage. Currently only the Track Medical Information option is implemented (as stated). 
 <img width="352" height="130" alt="Screenshot 2026-03-20 182353" src="https://github.com/user-attachments/assets/cbcb9b52-1167-4461-9d58-db3b5881ca30" />
@@ -22,3 +22,6 @@ This document is to show how to run and use this application when running.
 
 * If there are appointments and you view appointments you will get a screen that looks like this with appointments in a numbered list that are either scheduled or completed and tell what the reason is and when the appointment is (day and time).
 <img width="234" height="212" alt="Screenshot 2026-03-20 182620" src="https://github.com/user-attachments/assets/77ae308c-5c7e-4967-a198-ce5ec4ed5cf0" />
+
+* If there are appointments and you view appointments you will get a screen that looks like this with appointments in a numbered list that are either scheduled or completed and tell what the reason is and when the appointment is (day and time).
+
