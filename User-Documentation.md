@@ -14,6 +14,8 @@ This document is to show how to run and use this application when running.
 * You will face an initial menu where you can choose what to manage. Currently only the Track Medical Information option is implemented (as stated). 
 <img width="352" height="130" alt="Screenshot 2026-03-20 182353" src="https://github.com/user-attachments/assets/cbcb9b52-1167-4461-9d58-db3b5881ca30" />
 
+** Tracking Medical Information
+
 * After selecting the Track Medical Information option you will face a submenu for items to manage that looks as follows:
 <img width="257" height="98" alt="Screenshot 2026-03-20 182359" src="https://github.com/user-attachments/assets/72b4db0f-e388-4800-866c-663021bfc719" />
 
@@ -32,3 +34,4 @@ This document is to show how to run and use this application when running.
 * If you want to remove an appointment, you use the drop down menu to select an appointment that has already been made to remove. See the below example to see how the menu will look. 
 <img width="234" height="212" alt="Screenshot 2026-03-20 182620" src="https://github.com/user-attachments/assets/1c565903-6282-4d00-8b2f-59615447f17e" />
 
+* Every selection menu has a return to the previous menu option as you can see in the images above.
