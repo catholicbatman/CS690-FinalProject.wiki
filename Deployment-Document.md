@@ -1,7 +1,7 @@
 This document is for a semi-technical person to run and maintain the application
 
 ### Download the executable
-* Go to get the latest (release)[https://github.com/catholicbatman/CS690-FinalProject/releases/]
+* Go to get the latest [release](https://github.com/catholicbatman/CS690-FinalProject/releases/)
 * Download the executable called `final-project.zip`
 * Unzip it in your local environment
 
