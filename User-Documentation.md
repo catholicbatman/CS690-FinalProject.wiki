@@ -35,3 +35,20 @@ This document is to show how to run and use this application when running.
 <img width="234" height="212" alt="Screenshot 2026-03-20 182620" src="https://github.com/user-attachments/assets/1c565903-6282-4d00-8b2f-59615447f17e" />
 
 * Every selection menu has a return to the previous menu option as you can see in the images above.
+
+* If you choose to manage medications you will be given a menu with a few options for managing medications that looks like this:
+<img width="262" height="127" alt="Screenshot 2026-03-20 182650" src="https://github.com/user-attachments/assets/036065e3-6c32-4897-98de-80bba58b1af5" />
+
+* If you select to view the medications that are in the log, you'll get something like this.
+<img width="409" height="76" alt="Screenshot 2026-03-20 182655" src="https://github.com/user-attachments/assets/b42db2eb-ee92-49fe-9785-640f4c43dcdb" />
+
+* If want to add a medication you have to answer what the medication is, hit enter, and then tell how many times a day it is administered.
+<img width="374" height="74" alt="Screenshot 2026-03-20 182737" src="https://github.com/user-attachments/assets/c636554e-99b6-42c1-ba20-5f0369911817" />
+
+* If you want to remove a medication you will get a selection menu that includes all the current medications that the dog is taking to select one to remove.
+<img width="137" height="50" alt="Screenshot 2026-03-20 182751" src="https://github.com/user-attachments/assets/0bde171a-d3f9-4e60-9b09-f9098814deb8" />\
+
+* The Vaccination sub menu of the Tracking Medical Information menu is not yet doing anything in version 1.
+
+* That's all there is to using the software at this point! Enjoy!
+
