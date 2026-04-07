@@ -12,7 +12,7 @@ This document is to show how to run and use this application when running.
 * The app uses the selection panel for you to choose what you would like to do. You can pick an option by using arrow keys to move up and down and hitting enter to choose the option you want on all selection menus.
 
 * You will face an initial menu where you can choose what to manage. Currently only the Track Medical Information option is implemented (as stated). 
-<img width="352" height="130" alt="Screenshot 2026-03-20 182353" src="https://github.com/user-attachments/assets/cbcb9b52-1167-4461-9d58-db3b5881ca30" />
+<img width="830" height="175" alt="Screenshot 2026-04-07 154958" src="https://github.com/user-attachments/assets/fc4a8414-d312-448f-9f5a-28797bc3812c" />
 
 ## Managing Supply Inventory
 
