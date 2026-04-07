@@ -19,6 +19,8 @@ This document is to show how to run and use this application when running.
 * After selecting the Track Medical Information option you will face a submenu for items to manage that looks as follows:
 <img width="257" height="98" alt="Screenshot 2026-03-20 182359" src="https://github.com/user-attachments/assets/72b4db0f-e388-4800-866c-663021bfc719" />
 
+# Appointments
+
 * If you choose to manage appointments you will be given a menu with a few options for managing appointments that looks like this:
 <img width="240" height="112" alt="Screenshot 2026-03-20 182407" src="https://github.com/user-attachments/assets/629d7ce6-1ead-422b-9826-f6a85682639f" />
 
@@ -36,6 +38,8 @@ This document is to show how to run and use this application when running.
 
 * Every selection menu has a return to the previous menu option as you can see in the images above.
 
+# Medications
+
 * If you choose to manage medications you will be given a menu with a few options for managing medications that looks like this:
 <img width="262" height="127" alt="Screenshot 2026-03-20 182650" src="https://github.com/user-attachments/assets/036065e3-6c32-4897-98de-80bba58b1af5" />
 
@@ -48,7 +52,7 @@ This document is to show how to run and use this application when running.
 * If you want to remove a medication you will get a selection menu that includes all the current medications that the dog is taking to select one to remove.
 <img width="137" height="50" alt="Screenshot 2026-03-20 182751" src="https://github.com/user-attachments/assets/0bde171a-d3f9-4e60-9b09-f9098814deb8" />
 
-* The Vaccination sub menu of the Tracking Medical Information menu is not yet doing anything in version 1.
+# Vaccinations
 
-* That's all there is to using the software at this point! Enjoy!
+
 
