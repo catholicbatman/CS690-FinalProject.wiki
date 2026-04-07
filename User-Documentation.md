@@ -29,8 +29,8 @@ This document is to show how to run and use this application when running.
 <img width="776" height="541" alt="Screenshot 2026-04-07 134613" src="https://github.com/user-attachments/assets/0b6afb48-b5e7-4796-a926-0900fd0e4f55" />
 <img width="795" height="83" alt="Screenshot 2026-04-07 134630" src="https://github.com/user-attachments/assets/85e4cd86-ed91-43d0-a998-93ee08e1f0b3" />
 
-
-
+* If you want to view the exact supply log listing of supplies and you select that option you will get a listing of everything in the supply log one at a time with the amount of each item as seen below.
+<img width="717" height="531" alt="Screenshot 2026-04-07 134758" src="https://github.com/user-attachments/assets/d4e8027a-bffc-4125-89b3-e3a6d9987297" />
 
 ## Tracking Medical Information
 
@@ -84,6 +84,6 @@ This document is to show how to run and use this application when running.
 If you want to add a vaccination and select that option you will be asked a series of questions to enter it into the system, including the type, date it was administered, whether it is recurring or not, and if recurring how long until the next vaccination should be given. Please note the recurrence time needs to be given in months.
 <img width="763" height="171" alt="Screenshot 2026-04-07 134139" src="https://github.com/user-attachments/assets/123c6c26-d3b9-4aa2-bdac-a929180a5be9" />
 
-
+## Tracking Medical Information
 
 
