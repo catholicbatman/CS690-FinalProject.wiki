@@ -14,6 +14,20 @@ This document is to show how to run and use this application when running.
 * You will face an initial menu where you can choose what to manage. Currently only the Track Medical Information option is implemented (as stated). 
 <img width="352" height="130" alt="Screenshot 2026-03-20 182353" src="https://github.com/user-attachments/assets/cbcb9b52-1167-4461-9d58-db3b5881ca30" />
 
+## Managing Supply Inventory
+
+* After selecting the Manage Supply Inventory option you will face a submenu for items to manage that looks as follows:
+<img width="413" height="191" alt="Screenshot 2026-04-07 134558" src="https://github.com/user-attachments/assets/9bb589be-3e71-4224-9beb-8a19bd542c8d" />
+
+* If you choose to list low supply items the system will show you any supply item that you have less than 3 of in the supply log. See the following example:
+<img width="751" height="184" alt="Screenshot 2026-04-07 134641" src="https://github.com/user-attachments/assets/60f60cd2-f77f-484a-acc4-aefa059aef1c" />
+
+* If you select to add a supply item you will be asked a short amount of questions about the supply item, one example of this series of questions (with answers) is shown below.
+<img width="596" height="103" alt="Screenshot 2026-04-07 134726" src="https://github.com/user-attachments/assets/37ee621c-e367-4ba2-8d8a-7d1f9b653b67" />
+
+
+
+
 ## Tracking Medical Information
 
 * After selecting the Track Medical Information option you will face a submenu for items to manage that looks as follows:
