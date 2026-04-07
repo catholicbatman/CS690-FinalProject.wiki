@@ -95,6 +95,6 @@ This document is to show how to run and use this application when running.
 * If you choose to view the walks for the day the system will show you all of the walks in the walk log for that day. 
 <img width="414" height="77" alt="Screenshot 2026-04-07 135154" src="https://github.com/user-attachments/assets/e6815af1-dc92-42bd-8111-ea77bfd36a8b" />
 
-* Finally, if you choose to see all the walks recorded for the week, the system will show you all of the walks in the log in the order they were entered for that week. The system considers the week to start on Sunday, so it will show you all of the walks from Sunday of that week up to the day you currently are on. See the picture bel
+* Finally, if you choose to see all the walks recorded for the week, the system will show you all of the walks in the log in the order they were entered for that week, and tells you the date and time of the walk and how long the dog was walked for each entry. The system considers the week to start on Sunday, so it will show you all of the walks from Sunday of that week up to the day you currently are on. See the picture bel
 <img width="528" height="560" alt="Screenshot 2026-04-07 135213" src="https://github.com/user-attachments/assets/79fa1894-3d4c-4cd2-bc56-7fa72df95fb4" />
 ow.
