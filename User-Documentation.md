@@ -86,6 +86,15 @@ This document is to show how to run and use this application when running.
 
 ## Track Exercise
 
+* You will first face a submenu that looks like this where you can choose what to do:
+<img width="325" height="158" alt="Screenshot 2026-04-07 135132" src="https://github.com/user-attachments/assets/25edbdfd-ae33-458d-ba8b-4dfe52c1c66f" />
 
+* When you select to add a walk for the day you simply have to give the number of minutes you walked the dog; the system will automatically record today's date. See the below example. 
+<img width="463" height="48" alt="Screenshot 2026-04-07 135146" src="https://github.com/user-attachments/assets/d4a0f503-8aff-4c82-ac5b-fb311ef29ec2" />
 
+* If you choose to view the walks for the day the system will show you all of the walks in the walk log for that day. 
+<img width="414" height="77" alt="Screenshot 2026-04-07 135154" src="https://github.com/user-attachments/assets/e6815af1-dc92-42bd-8111-ea77bfd36a8b" />
 
+* Finally, if you choose to see all the walks recorded for the week, the system will show you all of the walks in the log in the order they were entered for that week. The system considers the week to start on Sunday, so it will show you all of the walks from Sunday of that week up to the day you currently are on. See the picture bel
+<img width="528" height="560" alt="Screenshot 2026-04-07 135213" src="https://github.com/user-attachments/assets/79fa1894-3d4c-4cd2-bc56-7fa72df95fb4" />
+ow.
