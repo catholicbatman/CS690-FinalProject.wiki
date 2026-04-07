@@ -54,5 +54,18 @@ This document is to show how to run and use this application when running.
 
 ### Vaccinations
 
+* If you choose to manage vaccinations you will get a menu like this:
+<img width="322" height="170" alt="Screenshot 2026-04-07 133910" src="https://github.com/user-attachments/assets/986c3e46-b537-48d9-8ebe-1d95d7941668" />
+
+* If you want to view the vaccinations given up to this point and you select that you will get a screen like this with the current vaccinations recorded:
+<img width="524" height="188" alt="Screenshot 2026-04-07 133918" src="https://github.com/user-attachments/assets/83d29f4c-605d-4278-8a78-e4f92ee0b8e1" />
+
+* If you want to get a reminder about when recurring vaccinations need to be scheduled and then given to the dog, you can select the view vaccination reminder option and it will provide you with a screen that shows what vaccines the dog has been given that are recurring, when the dog received them, and when you should schedule another one based on the recurrence time for that vaccine in the system. See below image for an example.
+<img width="826" height="196" alt="Screenshot 2026-04-07 133936" src="https://github.com/user-attachments/assets/8b01a152-8816-46ab-8c1b-4640a981430b" />
+
+If you want to add a vaccination and select that option you will be asked a series of questions to enter it into the system, including the type, date it was administered, whether it is recurring or not, and if recurring how long until the next vaccination should be given. Please note the recurrence time needs to be given in months.
+<img width="763" height="171" alt="Screenshot 2026-04-07 134139" src="https://github.com/user-attachments/assets/123c6c26-d3b9-4aa2-bdac-a929180a5be9" />
+
+
 
 
