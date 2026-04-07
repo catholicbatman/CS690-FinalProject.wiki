@@ -5,7 +5,7 @@ This document is to show how to run and use this application when running.
 * You can follow the steps in the [deployment document](https://github.com/catholicbatman/CS690-FinalProject/wiki/Deployment-Document) to run it in your local environment.
 
 ### Important notes on functionality
-* Currently, in version 1.0.0, only the `Track Medical Information` option on the initial menu is implemented and therefore working. Two of the three options under the Track Medical Information submenu are fully implemented and should work perfectly: `Appointments` and `Medications`. All of the other menu and submenu options are COMING SOON, so bear with us as we work to fully develop this software! 
+* Currently, in version 2.0.0, The first 3 option on the main menu are all fully implemented and therefore working, but the last two which are the meal system and the dog info are not yet done. All of the other menu and submenu options are COMING SOON, so bear with us as we work to fully develop this software! 
 
 ### Usage
 
@@ -81,9 +81,11 @@ This document is to show how to run and use this application when running.
 * If you want to get a reminder about when recurring vaccinations need to be scheduled and then given to the dog, you can select the view vaccination reminder option and it will provide you with a screen that shows what vaccines the dog has been given that are recurring, when the dog received them, and when you should schedule another one based on the recurrence time for that vaccine in the system. See below image for an example.
 <img width="826" height="196" alt="Screenshot 2026-04-07 133936" src="https://github.com/user-attachments/assets/8b01a152-8816-46ab-8c1b-4640a981430b" />
 
-If you want to add a vaccination and select that option you will be asked a series of questions to enter it into the system, including the type, date it was administered, whether it is recurring or not, and if recurring how long until the next vaccination should be given. Please note the recurrence time needs to be given in months.
+* If you want to add a vaccination and select that option you will be asked a series of questions to enter it into the system, including the type, date it was administered, whether it is recurring or not, and if recurring how long until the next vaccination should be given. Please note the recurrence time needs to be given in months.
 <img width="763" height="171" alt="Screenshot 2026-04-07 134139" src="https://github.com/user-attachments/assets/123c6c26-d3b9-4aa2-bdac-a929180a5be9" />
 
-## Tracking Medical Information
+## Track Exercise
+
+
 
 
