@@ -25,6 +25,10 @@ This document is to show how to run and use this application when running.
 * If you select to add a supply item you will be asked a short amount of questions about the supply item, one example of this series of questions (with answers) is shown below.
 <img width="596" height="103" alt="Screenshot 2026-04-07 134726" src="https://github.com/user-attachments/assets/37ee621c-e367-4ba2-8d8a-7d1f9b653b67" />
 
+* If you want to edit the inventory of items in the supply log then you can simply select that option, choose the item from a list you can select from, and then tell the system how many of that item should be in the inventory.
+<img width="776" height="541" alt="Screenshot 2026-04-07 134613" src="https://github.com/user-attachments/assets/0b6afb48-b5e7-4796-a926-0900fd0e4f55" />
+<img width="795" height="83" alt="Screenshot 2026-04-07 134630" src="https://github.com/user-attachments/assets/85e4cd86-ed91-43d0-a998-93ee08e1f0b3" />
+
 
 
 
