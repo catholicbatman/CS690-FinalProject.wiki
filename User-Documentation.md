@@ -5,7 +5,7 @@ This document is to show how to run and use this application when running.
 * You can follow the steps in the [deployment document](https://github.com/catholicbatman/CS690-FinalProject/wiki/Deployment-Document) to run it in your local environment.
 
 ### Important notes on functionality
-* Currently, in version 2.0.0, The first 3 options on the main menu are all fully implemented and therefore working, but the last two which are the meal system and the dog info are not yet done. All of the other menu and submenu options are COMING SOON, so bear with us as we work to fully develop this software! 
+* Currently, in version 3.0.0, The first 3 options on the main menu are all fully implemented and therefore working, but the last two which are the meal system and the dog info are still not yet done, however there are 18 function requirements implemented out of 23!. All of the other menu and submenu options are COMING SOON, so bear with us as we work to fully develop this software! 
 
 ### Usage
 
