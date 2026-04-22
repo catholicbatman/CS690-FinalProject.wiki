@@ -70,6 +70,10 @@ This document is to show how to run and use this application when running.
 * If you want to remove a medication you will get a selection menu that includes all the current medications that the dog is taking to select one to remove.
 <img width="137" height="50" alt="Screenshot 2026-03-20 182751" src="https://github.com/user-attachments/assets/0bde171a-d3f9-4e60-9b09-f9098814deb8" />
 
+* If you want to view the medication reminders it will give you a list with the medication name and how many times you need to administer each medication.
+<img width="346" height="50" alt="Screenshot 2026-04-22 182905" src="https://github.com/user-attachments/assets/1ac38346-eb16-43ec-8c16-d09505879b81" />
+
+
 ### Vaccinations
 
 * If you choose to manage vaccinations you will get a menu like this:
